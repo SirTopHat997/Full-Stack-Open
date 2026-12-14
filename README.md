@@ -10,4 +10,5 @@
 - 12/04/26
   - 2:00-2:50
 - 12/14/25
-  - 1:30-
+  - 1:30-2:00
+  - finished on 0b "CSS attributes can be examined in the Elements tab of the console:"
