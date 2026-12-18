@@ -1,12 +1,14 @@
 # Full-Stack-Open
 
-# Bookmarks
+## Bookmarks
 - Full Stack Open course landing page
   - https://fullstackopen.com/en/#course-contents
 - Full Stack Open submissions portal
   - https://studies.cs.helsinki.fi/stats/courses/fullstackopen
 
-# Time Logging
+## Time Logging
+
+### part0
 - 12/04/26
   - 2:00-2:50
 - 12/14/25
@@ -14,3 +16,5 @@
 - 12/17/26
   - 7:30 - 9:10
   - Finished on: *finished part0*
+
+### part1
